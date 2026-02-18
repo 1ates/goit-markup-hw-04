@@ -95,7 +95,6 @@ img {
   letter-spacing: 0.02em;
   color: #2e2f42;
   text-decoration: none;
-  padding: 16px 0;
 }
 
 .navbar .link::after {
@@ -353,4 +352,9 @@ img {
 
 .footer-social-title + .social-icons-list {
   gap: 16px;
+}
+
+.footer-socials .social-link:hover,
+.footer-socials .social-link:focus {
+  background-color: #31d0aa;
 }
